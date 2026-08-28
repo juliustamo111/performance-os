@@ -1,0 +1,1177 @@
+Lap/Interval Debug Report
+================================================================================
+
+Total FIT laps: 41
+Total engine intervals: 34
+
+FIT Lap 1
+  Start timestamp: 2026-08-04 05:42:17+00:00
+  End timestamp: 2026-08-04 05:47:40+00:00
+  Elapsed time: 322.405
+  Distance: 1000.0
+  Avg speed: None
+  Avg pace: 322.4
+  Lap trigger/event type: distance / stop
+  Message index: 0
+
+FIT Lap 2
+  Start timestamp: 2026-08-04 05:47:41+00:00
+  End timestamp: 2026-08-04 05:52:25+00:00
+  Elapsed time: 285.588
+  Distance: 1000.0
+  Avg speed: None
+  Avg pace: 285.59
+  Lap trigger/event type: distance / stop
+  Message index: 1
+
+FIT Lap 3
+  Start timestamp: 2026-08-04 05:52:26+00:00
+  End timestamp: 2026-08-04 05:57:28+00:00
+  Elapsed time: 302.737
+  Distance: 1000.0
+  Avg speed: None
+  Avg pace: 302.74
+  Lap trigger/event type: distance / stop
+  Message index: 2
+
+FIT Lap 4
+  Start timestamp: 2026-08-04 05:57:29+00:00
+  End timestamp: 2026-08-04 06:03:15+00:00
+  Elapsed time: 299.763
+  Distance: 1000.0
+  Avg speed: None
+  Avg pace: 299.76
+  Lap trigger/event type: distance / stop
+  Message index: 3
+
+FIT Lap 5
+  Start timestamp: 2026-08-04 06:03:16+00:00
+  End timestamp: 2026-08-04 06:04:41+00:00
+  Elapsed time: 85.491
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 213.73
+  Lap trigger/event type: distance / stop
+  Message index: 4
+
+FIT Lap 6
+  Start timestamp: 2026-08-04 06:04:42+00:00
+  End timestamp: 2026-08-04 06:05:26+00:00
+  Elapsed time: 45.0
+  Distance: 82.07
+  Avg speed: None
+  Avg pace: 548.31
+  Lap trigger/event type: time / stop
+  Message index: 5
+
+FIT Lap 7
+  Start timestamp: 2026-08-04 06:05:26+00:00
+  End timestamp: 2026-08-04 06:06:57+00:00
+  Elapsed time: 91.49
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 228.72
+  Lap trigger/event type: distance / stop
+  Message index: 6
+
+FIT Lap 8
+  Start timestamp: 2026-08-04 06:06:58+00:00
+  End timestamp: 2026-08-04 06:07:42+00:00
+  Elapsed time: 45.0
+  Distance: 83.15
+  Avg speed: None
+  Avg pace: 541.19
+  Lap trigger/event type: time / stop
+  Message index: 7
+
+FIT Lap 9
+  Start timestamp: 2026-08-04 06:07:42+00:00
+  End timestamp: 2026-08-04 06:09:13+00:00
+  Elapsed time: 90.608
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 226.52
+  Lap trigger/event type: distance / stop
+  Message index: 8
+
+FIT Lap 10
+  Start timestamp: 2026-08-04 06:09:14+00:00
+  End timestamp: 2026-08-04 06:09:58+00:00
+  Elapsed time: 45.0
+  Distance: 85.76
+  Avg speed: None
+  Avg pace: 524.72
+  Lap trigger/event type: time / stop
+  Message index: 9
+
+FIT Lap 11
+  Start timestamp: 2026-08-04 06:09:58+00:00
+  End timestamp: 2026-08-04 06:11:26+00:00
+  Elapsed time: 88.161
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 220.4
+  Lap trigger/event type: distance / stop
+  Message index: 10
+
+FIT Lap 12
+  Start timestamp: 2026-08-04 06:11:27+00:00
+  End timestamp: 2026-08-04 06:12:11+00:00
+  Elapsed time: 45.0
+  Distance: 79.7
+  Avg speed: None
+  Avg pace: 564.62
+  Lap trigger/event type: time / stop
+  Message index: 11
+
+FIT Lap 13
+  Start timestamp: 2026-08-04 06:12:11+00:00
+  End timestamp: 2026-08-04 06:13:39+00:00
+  Elapsed time: 88.379
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 220.95
+  Lap trigger/event type: distance / stop
+  Message index: 12
+
+FIT Lap 14
+  Start timestamp: 2026-08-04 06:13:40+00:00
+  End timestamp: 2026-08-04 06:14:24+00:00
+  Elapsed time: 45.0
+  Distance: 81.84
+  Avg speed: None
+  Avg pace: 549.85
+  Lap trigger/event type: time / stop
+  Message index: 13
+
+FIT Lap 15
+  Start timestamp: 2026-08-04 06:14:24+00:00
+  End timestamp: 2026-08-04 06:16:02+00:00
+  Elapsed time: 93.162
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 232.91
+  Lap trigger/event type: distance / stop
+  Message index: 14
+
+FIT Lap 16
+  Start timestamp: 2026-08-04 06:16:03+00:00
+  End timestamp: 2026-08-04 06:16:47+00:00
+  Elapsed time: 45.0
+  Distance: 78.85
+  Avg speed: None
+  Avg pace: 570.7
+  Lap trigger/event type: time / stop
+  Message index: 15
+
+FIT Lap 17
+  Start timestamp: 2026-08-04 06:16:47+00:00
+  End timestamp: 2026-08-04 06:18:32+00:00
+  Elapsed time: 101.572
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 253.93
+  Lap trigger/event type: distance / stop
+  Message index: 16
+
+FIT Lap 18
+  Start timestamp: 2026-08-04 06:18:33+00:00
+  End timestamp: 2026-08-04 06:19:33+00:00
+  Elapsed time: 45.0
+  Distance: 79.24
+  Avg speed: None
+  Avg pace: 567.9
+  Lap trigger/event type: time / stop
+  Message index: 17
+
+FIT Lap 19
+  Start timestamp: 2026-08-04 06:19:33+00:00
+  End timestamp: 2026-08-04 06:21:07+00:00
+  Elapsed time: 93.979
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 234.95
+  Lap trigger/event type: distance / stop
+  Message index: 18
+
+FIT Lap 20
+  Start timestamp: 2026-08-04 06:21:08+00:00
+  End timestamp: 2026-08-04 06:21:52+00:00
+  Elapsed time: 45.0
+  Distance: 86.59
+  Avg speed: None
+  Avg pace: 519.69
+  Lap trigger/event type: time / stop
+  Message index: 19
+
+FIT Lap 21
+  Start timestamp: 2026-08-04 06:21:52+00:00
+  End timestamp: 2026-08-04 06:23:21+00:00
+  Elapsed time: 88.299
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 220.75
+  Lap trigger/event type: distance / stop
+  Message index: 20
+
+FIT Lap 22
+  Start timestamp: 2026-08-04 06:23:22+00:00
+  End timestamp: 2026-08-04 06:24:06+00:00
+  Elapsed time: 45.0
+  Distance: 66.02
+  Avg speed: None
+  Avg pace: 681.61
+  Lap trigger/event type: time / stop
+  Message index: 21
+
+FIT Lap 23
+  Start timestamp: 2026-08-04 06:24:06+00:00
+  End timestamp: 2026-08-04 06:25:40+00:00
+  Elapsed time: 94.152
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 235.38
+  Lap trigger/event type: distance / stop
+  Message index: 22
+
+FIT Lap 24
+  Start timestamp: 2026-08-04 06:25:41+00:00
+  End timestamp: 2026-08-04 06:26:39+00:00
+  Elapsed time: 45.0
+  Distance: 71.62
+  Avg speed: None
+  Avg pace: 628.32
+  Lap trigger/event type: time / stop
+  Message index: 23
+
+FIT Lap 25
+  Start timestamp: 2026-08-04 06:26:39+00:00
+  End timestamp: 2026-08-04 06:28:07+00:00
+  Elapsed time: 87.727
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 219.32
+  Lap trigger/event type: distance / stop
+  Message index: 24
+
+FIT Lap 26
+  Start timestamp: 2026-08-04 06:28:08+00:00
+  End timestamp: 2026-08-04 06:28:52+00:00
+  Elapsed time: 45.0
+  Distance: 88.6
+  Avg speed: None
+  Avg pace: 507.9
+  Lap trigger/event type: time / stop
+  Message index: 25
+
+FIT Lap 27
+  Start timestamp: 2026-08-04 06:28:52+00:00
+  End timestamp: 2026-08-04 06:30:23+00:00
+  Elapsed time: 91.378
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 228.44
+  Lap trigger/event type: distance / stop
+  Message index: 26
+
+FIT Lap 28
+  Start timestamp: 2026-08-04 06:30:24+00:00
+  End timestamp: 2026-08-04 06:31:08+00:00
+  Elapsed time: 45.0
+  Distance: 77.81
+  Avg speed: None
+  Avg pace: 578.33
+  Lap trigger/event type: time / stop
+  Message index: 27
+
+FIT Lap 29
+  Start timestamp: 2026-08-04 06:31:08+00:00
+  End timestamp: 2026-08-04 06:32:42+00:00
+  Elapsed time: 93.674
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 234.19
+  Lap trigger/event type: distance / stop
+  Message index: 28
+
+FIT Lap 30
+  Start timestamp: 2026-08-04 06:32:43+00:00
+  End timestamp: 2026-08-04 06:33:27+00:00
+  Elapsed time: 45.0
+  Distance: 72.04
+  Avg speed: None
+  Avg pace: 624.65
+  Lap trigger/event type: time / stop
+  Message index: 29
+
+FIT Lap 31
+  Start timestamp: 2026-08-04 06:33:27+00:00
+  End timestamp: 2026-08-04 06:35:04+00:00
+  Elapsed time: 96.893
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 242.23
+  Lap trigger/event type: distance / stop
+  Message index: 30
+
+FIT Lap 32
+  Start timestamp: 2026-08-04 06:35:05+00:00
+  End timestamp: 2026-08-04 06:35:58+00:00
+  Elapsed time: 45.0
+  Distance: 74.23
+  Avg speed: None
+  Avg pace: 606.22
+  Lap trigger/event type: time / stop
+  Message index: 31
+
+FIT Lap 33
+  Start timestamp: 2026-08-04 06:35:58+00:00
+  End timestamp: 2026-08-04 06:37:27+00:00
+  Elapsed time: 88.591
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 221.48
+  Lap trigger/event type: distance / stop
+  Message index: 32
+
+FIT Lap 34
+  Start timestamp: 2026-08-04 06:37:28+00:00
+  End timestamp: 2026-08-04 06:38:15+00:00
+  Elapsed time: 45.0
+  Distance: 83.25
+  Avg speed: None
+  Avg pace: 540.54
+  Lap trigger/event type: time / stop
+  Message index: 33
+
+FIT Lap 35
+  Start timestamp: 2026-08-04 06:38:15+00:00
+  End timestamp: 2026-08-04 06:39:49+00:00
+  Elapsed time: 94.212
+  Distance: 400.0
+  Avg speed: None
+  Avg pace: 235.53
+  Lap trigger/event type: distance / stop
+  Message index: 34
+
+FIT Lap 36
+  Start timestamp: 2026-08-04 06:39:50+00:00
+  End timestamp: 2026-08-04 06:40:34+00:00
+  Elapsed time: 45.0
+  Distance: 71.25
+  Avg speed: None
+  Avg pace: 631.58
+  Lap trigger/event type: time / stop
+  Message index: 35
+
+FIT Lap 37
+  Start timestamp: 2026-08-04 06:40:34+00:00
+  End timestamp: 2026-08-04 06:46:00+00:00
+  Elapsed time: 300.495
+  Distance: 1000.0
+  Avg speed: None
+  Avg pace: 300.5
+  Lap trigger/event type: distance / stop
+  Message index: 36
+
+FIT Lap 38
+  Start timestamp: 2026-08-04 06:46:01+00:00
+  End timestamp: 2026-08-04 06:51:58+00:00
+  Elapsed time: 295.105
+  Distance: 1000.0
+  Avg speed: None
+  Avg pace: 295.11
+  Lap trigger/event type: distance / stop
+  Message index: 37
+
+FIT Lap 39
+  Start timestamp: 2026-08-04 06:51:59+00:00
+  End timestamp: 2026-08-04 06:57:29+00:00
+  Elapsed time: 311.682
+  Distance: 1000.0
+  Avg speed: None
+  Avg pace: 311.68
+  Lap trigger/event type: distance / stop
+  Message index: 38
+
+FIT Lap 40
+  Start timestamp: 2026-08-04 06:57:30+00:00
+  End timestamp: 2026-08-04 07:02:38+00:00
+  Elapsed time: 309.416
+  Distance: 1000.0
+  Avg speed: None
+  Avg pace: 309.42
+  Lap trigger/event type: distance / stop
+  Message index: 39
+
+FIT Lap 41
+  Start timestamp: 2026-08-04 07:02:39+00:00
+  End timestamp: 2026-08-04 07:04:49+00:00
+  Elapsed time: 103.535
+  Distance: 344.55
+  Avg speed: None
+  Avg pace: 300.49
+  Lap trigger/event type: session_end / stop
+  Message index: 40
+
+Engine Interval 1
+  Interval number: 0
+  Type: Warmup
+  Start timestamp: 2026-08-04 05:42:17+00:00
+  End timestamp: 2026-08-04 06:03:15+00:00
+  Duration: 1258.0
+  Distance: 4000.92
+  Calculated pace: 314.47
+  Sample range: 0-317
+
+Engine Interval 2
+  Interval number: 1
+  Type: Interval
+  Start timestamp: 2026-08-04 06:03:21+00:00
+  End timestamp: 2026-08-04 06:04:54+00:00
+  Duration: 93.0
+  Distance: 403.16
+  Calculated pace: 230.41
+  Sample range: 317-345
+
+Engine Interval 3
+  Interval number: 1
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:04:59+00:00
+  End timestamp: 2026-08-04 06:05:46+00:00
+  Duration: 47.0
+  Distance: 128.17
+  Calculated pace: 366.3
+  Sample range: 345-365
+
+Engine Interval 4
+  Interval number: 2
+  Type: Interval
+  Start timestamp: 2026-08-04 06:05:50+00:00
+  End timestamp: 2026-08-04 06:07:49+00:00
+  Duration: 119.0
+  Distance: 408.31
+  Calculated pace: 291.55
+  Sample range: 365-408
+
+Engine Interval 5
+  Interval number: 2
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:07:54+00:00
+  End timestamp: 2026-08-04 06:08:42+00:00
+  Duration: 48.0
+  Distance: 211.74
+  Calculated pace: 226.76
+  Sample range: 408-426
+
+Engine Interval 6
+  Interval number: 3
+  Type: Interval
+  Start timestamp: 2026-08-04 06:08:43+00:00
+  End timestamp: 2026-08-04 06:10:41+00:00
+  Duration: 118.0
+  Distance: 413.63
+  Calculated pace: 284.9
+  Sample range: 426-462
+
+Engine Interval 7
+  Interval number: 3
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:10:42+00:00
+  End timestamp: 2026-08-04 06:11:32+00:00
+  Duration: 50.0
+  Distance: 221.73
+  Calculated pace: 225.73
+  Sample range: 462-478
+
+Engine Interval 8
+  Interval number: 4
+  Type: Interval
+  Start timestamp: 2026-08-04 06:11:41+00:00
+  End timestamp: 2026-08-04 06:13:30+00:00
+  Duration: 109.0
+  Distance: 405.79
+  Calculated pace: 268.82
+  Sample range: 478-516
+
+Engine Interval 9
+  Interval number: 4
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:13:35+00:00
+  End timestamp: 2026-08-04 06:14:21+00:00
+  Duration: 46.0
+  Distance: 94.86
+  Calculated pace: 485.44
+  Sample range: 516-530
+
+Engine Interval 10
+  Interval number: 5
+  Type: Interval
+  Start timestamp: 2026-08-04 06:14:24+00:00
+  End timestamp: 2026-08-04 06:16:02+00:00
+  Duration: 98.0
+  Distance: 400.8
+  Calculated pace: 244.5
+  Sample range: 530-563
+
+Engine Interval 11
+  Interval number: 5
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:16:04+00:00
+  End timestamp: 2026-08-04 06:16:50+00:00
+  Duration: 46.0
+  Distance: 82.92
+  Calculated pace: 555.56
+  Sample range: 563-577
+
+Engine Interval 12
+  Interval number: 6
+  Type: Interval
+  Start timestamp: 2026-08-04 06:16:55+00:00
+  End timestamp: 2026-08-04 06:18:53+00:00
+  Duration: 118.0
+  Distance: 405.71
+  Calculated pace: 290.7
+  Sample range: 577-612
+
+Engine Interval 13
+  Interval number: 6
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:18:58+00:00
+  End timestamp: 2026-08-04 06:19:43+00:00
+  Duration: 45.0
+  Distance: 58.82
+  Calculated pace: 763.36
+  Sample range: 612-627
+
+Engine Interval 14
+  Interval number: 7
+  Type: Interval
+  Start timestamp: 2026-08-04 06:19:45+00:00
+  End timestamp: 2026-08-04 06:21:17+00:00
+  Duration: 92.0
+  Distance: 400.62
+  Calculated pace: 229.89
+  Sample range: 627-657
+
+Engine Interval 15
+  Interval number: 7
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:21:23+00:00
+  End timestamp: 2026-08-04 06:22:11+00:00
+  Duration: 48.0
+  Distance: 122.17
+  Calculated pace: 392.16
+  Sample range: 657-674
+
+Engine Interval 16
+  Interval number: 8
+  Type: Interval
+  Start timestamp: 2026-08-04 06:22:14+00:00
+  End timestamp: 2026-08-04 06:24:18+00:00
+  Duration: 124.0
+  Distance: 408.45
+  Calculated pace: 303.95
+  Sample range: 674-714
+
+Engine Interval 17
+  Interval number: 8
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:24:21+00:00
+  End timestamp: 2026-08-04 06:25:09+00:00
+  Duration: 48.0
+  Distance: 229.4
+  Calculated pace: 209.21
+  Sample range: 714-732
+
+Engine Interval 18
+  Interval number: 9
+  Type: Interval
+  Start timestamp: 2026-08-04 06:25:10+00:00
+  End timestamp: 2026-08-04 06:27:29+00:00
+  Duration: 139.0
+  Distance: 402.33
+  Calculated pace: 346.02
+  Sample range: 732-770
+
+Engine Interval 19
+  Interval number: 9
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:27:30+00:00
+  End timestamp: 2026-08-04 06:28:19+00:00
+  Duration: 49.0
+  Distance: 218.22
+  Calculated pace: 224.72
+  Sample range: 770-788
+
+Engine Interval 20
+  Interval number: 10
+  Type: Interval
+  Start timestamp: 2026-08-04 06:28:22+00:00
+  End timestamp: 2026-08-04 06:30:11+00:00
+  Duration: 109.0
+  Distance: 400.73
+  Calculated pace: 271.74
+  Sample range: 788-821
+
+Engine Interval 21
+  Interval number: 10
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:30:16+00:00
+  End timestamp: 2026-08-04 06:31:01+00:00
+  Duration: 45.0
+  Distance: 95.24
+  Calculated pace: 471.7
+  Sample range: 821-832
+
+Engine Interval 22
+  Interval number: 11
+  Type: Interval
+  Start timestamp: 2026-08-04 06:31:04+00:00
+  End timestamp: 2026-08-04 06:32:41+00:00
+  Duration: 97.0
+  Distance: 404.83
+  Calculated pace: 239.81
+  Sample range: 832-866
+
+Engine Interval 23
+  Interval number: 11
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:32:42+00:00
+  End timestamp: 2026-08-04 06:33:27+00:00
+  Duration: 45.0
+  Distance: 71.33
+  Calculated pace: 628.93
+  Sample range: 866-879
+
+Engine Interval 24
+  Interval number: 12
+  Type: Interval
+  Start timestamp: 2026-08-04 06:33:29+00:00
+  End timestamp: 2026-08-04 06:35:07+00:00
+  Duration: 98.0
+  Distance: 402.68
+  Calculated pace: 243.31
+  Sample range: 879-907
+
+Engine Interval 25
+  Interval number: 12
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:35:14+00:00
+  End timestamp: 2026-08-04 06:36:01+00:00
+  Duration: 47.0
+  Distance: 61.69
+  Calculated pace: 763.36
+  Sample range: 907-920
+
+Engine Interval 26
+  Interval number: 13
+  Type: Interval
+  Start timestamp: 2026-08-04 06:36:03+00:00
+  End timestamp: 2026-08-04 06:37:35+00:00
+  Duration: 92.0
+  Distance: 408.38
+  Calculated pace: 225.23
+  Sample range: 920-951
+
+Engine Interval 27
+  Interval number: 13
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:37:44+00:00
+  End timestamp: 2026-08-04 06:38:29+00:00
+  Duration: 45.0
+  Distance: 90.54
+  Calculated pace: 497.51
+  Sample range: 951-980
+
+Engine Interval 28
+  Interval number: 14
+  Type: Interval
+  Start timestamp: 2026-08-04 06:38:31+00:00
+  End timestamp: 2026-08-04 06:40:22+00:00
+  Duration: 111.0
+  Distance: 402.36
+  Calculated pace: 276.24
+  Sample range: 980-1015
+
+Engine Interval 29
+  Interval number: 14
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:40:26+00:00
+  End timestamp: 2026-08-04 06:41:17+00:00
+  Duration: 51.0
+  Distance: 57.12
+  Calculated pace: 892.86
+  Sample range: 1015-1026
+
+Engine Interval 30
+  Interval number: 15
+  Type: Interval
+  Start timestamp: 2026-08-04 06:41:18+00:00
+  End timestamp: 2026-08-04 06:43:24+00:00
+  Duration: 126.0
+  Distance: 421.7
+  Calculated pace: 298.51
+  Sample range: 1026-1054
+
+Engine Interval 31
+  Interval number: 15
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:43:25+00:00
+  End timestamp: 2026-08-04 06:44:14+00:00
+  Duration: 49.0
+  Distance: 166.16
+  Calculated pace: 294.99
+  Sample range: 1054-1066
+
+Engine Interval 32
+  Interval number: 16
+  Type: Interval
+  Start timestamp: 2026-08-04 06:44:15+00:00
+  End timestamp: 2026-08-04 06:46:16+00:00
+  Duration: 121.0
+  Distance: 411.79
+  Calculated pace: 294.12
+  Sample range: 1066-1096
+
+Engine Interval 33
+  Interval number: 16
+  Type: Recovery
+  Start timestamp: 2026-08-04 06:46:21+00:00
+  End timestamp: 2026-08-04 06:47:08+00:00
+  Duration: 47.0
+  Distance: 147.93
+  Calculated pace: 317.46
+  Sample range: 1096-1108
+
+Engine Interval 34
+  Interval number: 0
+  Type: Cooldown
+  Start timestamp: 2026-08-04 06:47:09+00:00
+  End timestamp: 2026-08-04 07:04:22+00:00
+  Duration: 1033.0
+  Distance: 3123.64
+  Calculated pace: 331.13
+  Sample range: 1108-1369
+
+Comparison
+--------------------------------------------------------------------------------
+
+FIT Lap 1
+  2026-08-04 05:42:17+00:00 -> 2026-08-04 05:47:40+00:00
+  Distance: 1000.0
+  Avg pace: 322.4
+Engine Interval 1
+  2026-08-04 05:42:17+00:00 -> 2026-08-04 06:03:15+00:00
+  Distance: 4000.92
+  Calculated pace: 314.47
+  Timestamp overlap: 100%
+  Pace difference: 7.93 sec/km
+  MATCH = NO
+
+FIT Lap 2
+  2026-08-04 05:47:41+00:00 -> 2026-08-04 05:52:25+00:00
+  Distance: 1000.0
+  Avg pace: 285.59
+Engine Interval 2
+  2026-08-04 06:03:21+00:00 -> 2026-08-04 06:04:54+00:00
+  Distance: 403.16
+  Calculated pace: 230.41
+  Timestamp overlap: 0%
+  Pace difference: 55.18 sec/km
+  MATCH = NO
+
+FIT Lap 3
+  2026-08-04 05:52:26+00:00 -> 2026-08-04 05:57:28+00:00
+  Distance: 1000.0
+  Avg pace: 302.74
+Engine Interval 3
+  2026-08-04 06:04:59+00:00 -> 2026-08-04 06:05:46+00:00
+  Distance: 128.17
+  Calculated pace: 366.3
+  Timestamp overlap: 0%
+  Pace difference: 63.56 sec/km
+  MATCH = NO
+
+FIT Lap 4
+  2026-08-04 05:57:29+00:00 -> 2026-08-04 06:03:15+00:00
+  Distance: 1000.0
+  Avg pace: 299.76
+Engine Interval 4
+  2026-08-04 06:05:50+00:00 -> 2026-08-04 06:07:49+00:00
+  Distance: 408.31
+  Calculated pace: 291.55
+  Timestamp overlap: 0%
+  Pace difference: 8.21 sec/km
+  MATCH = NO
+
+FIT Lap 5
+  2026-08-04 06:03:16+00:00 -> 2026-08-04 06:04:41+00:00
+  Distance: 400.0
+  Avg pace: 213.73
+Engine Interval 5
+  2026-08-04 06:07:54+00:00 -> 2026-08-04 06:08:42+00:00
+  Distance: 211.74
+  Calculated pace: 226.76
+  Timestamp overlap: 0%
+  Pace difference: 13.03 sec/km
+  MATCH = NO
+
+FIT Lap 6
+  2026-08-04 06:04:42+00:00 -> 2026-08-04 06:05:26+00:00
+  Distance: 82.07
+  Avg pace: 548.31
+Engine Interval 6
+  2026-08-04 06:08:43+00:00 -> 2026-08-04 06:10:41+00:00
+  Distance: 413.63
+  Calculated pace: 284.9
+  Timestamp overlap: 0%
+  Pace difference: 263.41 sec/km
+  MATCH = NO
+
+FIT Lap 7
+  2026-08-04 06:05:26+00:00 -> 2026-08-04 06:06:57+00:00
+  Distance: 400.0
+  Avg pace: 228.72
+Engine Interval 7
+  2026-08-04 06:10:42+00:00 -> 2026-08-04 06:11:32+00:00
+  Distance: 221.73
+  Calculated pace: 225.73
+  Timestamp overlap: 0%
+  Pace difference: 2.99 sec/km
+  MATCH = NO
+
+FIT Lap 8
+  2026-08-04 06:06:58+00:00 -> 2026-08-04 06:07:42+00:00
+  Distance: 83.15
+  Avg pace: 541.19
+Engine Interval 8
+  2026-08-04 06:11:41+00:00 -> 2026-08-04 06:13:30+00:00
+  Distance: 405.79
+  Calculated pace: 268.82
+  Timestamp overlap: 0%
+  Pace difference: 272.37 sec/km
+  MATCH = NO
+
+FIT Lap 9
+  2026-08-04 06:07:42+00:00 -> 2026-08-04 06:09:13+00:00
+  Distance: 400.0
+  Avg pace: 226.52
+Engine Interval 9
+  2026-08-04 06:13:35+00:00 -> 2026-08-04 06:14:21+00:00
+  Distance: 94.86
+  Calculated pace: 485.44
+  Timestamp overlap: 0%
+  Pace difference: 258.92 sec/km
+  MATCH = NO
+
+FIT Lap 10
+  2026-08-04 06:09:14+00:00 -> 2026-08-04 06:09:58+00:00
+  Distance: 85.76
+  Avg pace: 524.72
+Engine Interval 10
+  2026-08-04 06:14:24+00:00 -> 2026-08-04 06:16:02+00:00
+  Distance: 400.8
+  Calculated pace: 244.5
+  Timestamp overlap: 0%
+  Pace difference: 280.22 sec/km
+  MATCH = NO
+
+FIT Lap 11
+  2026-08-04 06:09:58+00:00 -> 2026-08-04 06:11:26+00:00
+  Distance: 400.0
+  Avg pace: 220.4
+Engine Interval 11
+  2026-08-04 06:16:04+00:00 -> 2026-08-04 06:16:50+00:00
+  Distance: 82.92
+  Calculated pace: 555.56
+  Timestamp overlap: 0%
+  Pace difference: 335.16 sec/km
+  MATCH = NO
+
+FIT Lap 12
+  2026-08-04 06:11:27+00:00 -> 2026-08-04 06:12:11+00:00
+  Distance: 79.7
+  Avg pace: 564.62
+Engine Interval 12
+  2026-08-04 06:16:55+00:00 -> 2026-08-04 06:18:53+00:00
+  Distance: 405.71
+  Calculated pace: 290.7
+  Timestamp overlap: 0%
+  Pace difference: 273.92 sec/km
+  MATCH = NO
+
+FIT Lap 13
+  2026-08-04 06:12:11+00:00 -> 2026-08-04 06:13:39+00:00
+  Distance: 400.0
+  Avg pace: 220.95
+Engine Interval 13
+  2026-08-04 06:18:58+00:00 -> 2026-08-04 06:19:43+00:00
+  Distance: 58.82
+  Calculated pace: 763.36
+  Timestamp overlap: 0%
+  Pace difference: 542.41 sec/km
+  MATCH = NO
+
+FIT Lap 14
+  2026-08-04 06:13:40+00:00 -> 2026-08-04 06:14:24+00:00
+  Distance: 81.84
+  Avg pace: 549.85
+Engine Interval 14
+  2026-08-04 06:19:45+00:00 -> 2026-08-04 06:21:17+00:00
+  Distance: 400.62
+  Calculated pace: 229.89
+  Timestamp overlap: 0%
+  Pace difference: 319.96 sec/km
+  MATCH = NO
+
+FIT Lap 15
+  2026-08-04 06:14:24+00:00 -> 2026-08-04 06:16:02+00:00
+  Distance: 400.0
+  Avg pace: 232.91
+Engine Interval 15
+  2026-08-04 06:21:23+00:00 -> 2026-08-04 06:22:11+00:00
+  Distance: 122.17
+  Calculated pace: 392.16
+  Timestamp overlap: 0%
+  Pace difference: 159.25 sec/km
+  MATCH = NO
+
+FIT Lap 16
+  2026-08-04 06:16:03+00:00 -> 2026-08-04 06:16:47+00:00
+  Distance: 78.85
+  Avg pace: 570.7
+Engine Interval 16
+  2026-08-04 06:22:14+00:00 -> 2026-08-04 06:24:18+00:00
+  Distance: 408.45
+  Calculated pace: 303.95
+  Timestamp overlap: 0%
+  Pace difference: 266.75 sec/km
+  MATCH = NO
+
+FIT Lap 17
+  2026-08-04 06:16:47+00:00 -> 2026-08-04 06:18:32+00:00
+  Distance: 400.0
+  Avg pace: 253.93
+Engine Interval 17
+  2026-08-04 06:24:21+00:00 -> 2026-08-04 06:25:09+00:00
+  Distance: 229.4
+  Calculated pace: 209.21
+  Timestamp overlap: 0%
+  Pace difference: 44.72 sec/km
+  MATCH = NO
+
+FIT Lap 18
+  2026-08-04 06:18:33+00:00 -> 2026-08-04 06:19:33+00:00
+  Distance: 79.24
+  Avg pace: 567.9
+Engine Interval 18
+  2026-08-04 06:25:10+00:00 -> 2026-08-04 06:27:29+00:00
+  Distance: 402.33
+  Calculated pace: 346.02
+  Timestamp overlap: 0%
+  Pace difference: 221.88 sec/km
+  MATCH = NO
+
+FIT Lap 19
+  2026-08-04 06:19:33+00:00 -> 2026-08-04 06:21:07+00:00
+  Distance: 400.0
+  Avg pace: 234.95
+Engine Interval 19
+  2026-08-04 06:27:30+00:00 -> 2026-08-04 06:28:19+00:00
+  Distance: 218.22
+  Calculated pace: 224.72
+  Timestamp overlap: 0%
+  Pace difference: 10.23 sec/km
+  MATCH = NO
+
+FIT Lap 20
+  2026-08-04 06:21:08+00:00 -> 2026-08-04 06:21:52+00:00
+  Distance: 86.59
+  Avg pace: 519.69
+Engine Interval 20
+  2026-08-04 06:28:22+00:00 -> 2026-08-04 06:30:11+00:00
+  Distance: 400.73
+  Calculated pace: 271.74
+  Timestamp overlap: 0%
+  Pace difference: 247.95 sec/km
+  MATCH = NO
+
+FIT Lap 21
+  2026-08-04 06:21:52+00:00 -> 2026-08-04 06:23:21+00:00
+  Distance: 400.0
+  Avg pace: 220.75
+Engine Interval 21
+  2026-08-04 06:30:16+00:00 -> 2026-08-04 06:31:01+00:00
+  Distance: 95.24
+  Calculated pace: 471.7
+  Timestamp overlap: 0%
+  Pace difference: 250.95 sec/km
+  MATCH = NO
+
+FIT Lap 22
+  2026-08-04 06:23:22+00:00 -> 2026-08-04 06:24:06+00:00
+  Distance: 66.02
+  Avg pace: 681.61
+Engine Interval 22
+  2026-08-04 06:31:04+00:00 -> 2026-08-04 06:32:41+00:00
+  Distance: 404.83
+  Calculated pace: 239.81
+  Timestamp overlap: 0%
+  Pace difference: 441.8 sec/km
+  MATCH = NO
+
+FIT Lap 23
+  2026-08-04 06:24:06+00:00 -> 2026-08-04 06:25:40+00:00
+  Distance: 400.0
+  Avg pace: 235.38
+Engine Interval 23
+  2026-08-04 06:32:42+00:00 -> 2026-08-04 06:33:27+00:00
+  Distance: 71.33
+  Calculated pace: 628.93
+  Timestamp overlap: 0%
+  Pace difference: 393.55 sec/km
+  MATCH = NO
+
+FIT Lap 24
+  2026-08-04 06:25:41+00:00 -> 2026-08-04 06:26:39+00:00
+  Distance: 71.62
+  Avg pace: 628.32
+Engine Interval 24
+  2026-08-04 06:33:29+00:00 -> 2026-08-04 06:35:07+00:00
+  Distance: 402.68
+  Calculated pace: 243.31
+  Timestamp overlap: 0%
+  Pace difference: 385.01 sec/km
+  MATCH = NO
+
+FIT Lap 25
+  2026-08-04 06:26:39+00:00 -> 2026-08-04 06:28:07+00:00
+  Distance: 400.0
+  Avg pace: 219.32
+Engine Interval 25
+  2026-08-04 06:35:14+00:00 -> 2026-08-04 06:36:01+00:00
+  Distance: 61.69
+  Calculated pace: 763.36
+  Timestamp overlap: 0%
+  Pace difference: 544.04 sec/km
+  MATCH = NO
+
+FIT Lap 26
+  2026-08-04 06:28:08+00:00 -> 2026-08-04 06:28:52+00:00
+  Distance: 88.6
+  Avg pace: 507.9
+Engine Interval 26
+  2026-08-04 06:36:03+00:00 -> 2026-08-04 06:37:35+00:00
+  Distance: 408.38
+  Calculated pace: 225.23
+  Timestamp overlap: 0%
+  Pace difference: 282.67 sec/km
+  MATCH = NO
+
+FIT Lap 27
+  2026-08-04 06:28:52+00:00 -> 2026-08-04 06:30:23+00:00
+  Distance: 400.0
+  Avg pace: 228.44
+Engine Interval 27
+  2026-08-04 06:37:44+00:00 -> 2026-08-04 06:38:29+00:00
+  Distance: 90.54
+  Calculated pace: 497.51
+  Timestamp overlap: 0%
+  Pace difference: 269.07 sec/km
+  MATCH = NO
+
+FIT Lap 28
+  2026-08-04 06:30:24+00:00 -> 2026-08-04 06:31:08+00:00
+  Distance: 77.81
+  Avg pace: 578.33
+Engine Interval 28
+  2026-08-04 06:38:31+00:00 -> 2026-08-04 06:40:22+00:00
+  Distance: 402.36
+  Calculated pace: 276.24
+  Timestamp overlap: 0%
+  Pace difference: 302.09 sec/km
+  MATCH = NO
+
+FIT Lap 29
+  2026-08-04 06:31:08+00:00 -> 2026-08-04 06:32:42+00:00
+  Distance: 400.0
+  Avg pace: 234.19
+Engine Interval 29
+  2026-08-04 06:40:26+00:00 -> 2026-08-04 06:41:17+00:00
+  Distance: 57.12
+  Calculated pace: 892.86
+  Timestamp overlap: 0%
+  Pace difference: 658.67 sec/km
+  MATCH = NO
+
+FIT Lap 30
+  2026-08-04 06:32:43+00:00 -> 2026-08-04 06:33:27+00:00
+  Distance: 72.04
+  Avg pace: 624.65
+Engine Interval 30
+  2026-08-04 06:41:18+00:00 -> 2026-08-04 06:43:24+00:00
+  Distance: 421.7
+  Calculated pace: 298.51
+  Timestamp overlap: 0%
+  Pace difference: 326.14 sec/km
+  MATCH = NO
+
+FIT Lap 31
+  2026-08-04 06:33:27+00:00 -> 2026-08-04 06:35:04+00:00
+  Distance: 400.0
+  Avg pace: 242.23
+Engine Interval 31
+  2026-08-04 06:43:25+00:00 -> 2026-08-04 06:44:14+00:00
+  Distance: 166.16
+  Calculated pace: 294.99
+  Timestamp overlap: 0%
+  Pace difference: 52.76 sec/km
+  MATCH = NO
+
+FIT Lap 32
+  2026-08-04 06:35:05+00:00 -> 2026-08-04 06:35:58+00:00
+  Distance: 74.23
+  Avg pace: 606.22
+Engine Interval 32
+  2026-08-04 06:44:15+00:00 -> 2026-08-04 06:46:16+00:00
+  Distance: 411.79
+  Calculated pace: 294.12
+  Timestamp overlap: 0%
+  Pace difference: 312.1 sec/km
+  MATCH = NO
+
+FIT Lap 33
+  2026-08-04 06:35:58+00:00 -> 2026-08-04 06:37:27+00:00
+  Distance: 400.0
+  Avg pace: 221.48
+Engine Interval 33
+  2026-08-04 06:46:21+00:00 -> 2026-08-04 06:47:08+00:00
+  Distance: 147.93
+  Calculated pace: 317.46
+  Timestamp overlap: 0%
+  Pace difference: 95.98 sec/km
+  MATCH = NO
+
+FIT Lap 34
+  2026-08-04 06:37:28+00:00 -> 2026-08-04 06:38:15+00:00
+  Distance: 83.25
+  Avg pace: 540.54
+Engine Interval 34
+  2026-08-04 06:47:09+00:00 -> 2026-08-04 07:04:22+00:00
+  Distance: 3123.64
+  Calculated pace: 331.13
+  Timestamp overlap: 0%
+  Pace difference: 209.41 sec/km
+  MATCH = NO
+
+Summary
+--------------------------------------------------------------------------------
+Matched: 0
+Unmatched: 34
+Offset detected: YES
+Extra laps: 7
+Missing laps: 0
+
+Recommendation:
+  Inspect the FIT lap event trigger and workout-step index fields first; then compare lap start/end timestamps and message_index values against the interval sample boundaries.

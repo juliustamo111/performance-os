@@ -1,0 +1,178 @@
+"""Rule-based workout intent definitions that consume the performance model vocabulary."""
+
+from __future__ import annotations
+
+from backend.performance_model.shared.fatigue import CARDIOVASCULAR_FATIGUE, MECHANICAL_FATIGUE, UNKNOWN_FATIGUE
+from backend.performance_model.shared.recovery import MODERATE_RECOVERY, POOR_RECOVERY
+from backend.workout_intent.intent_models import IntentDefinition
+
+
+RUNNING_INTENTS = {
+    "easy_run": IntentDefinition(
+        key="easy_run",
+        title="Easy Run",
+        description="Low-stress aerobic run with relaxed form and steady pacing.",
+        success_characteristics=("steady_pacing", "relaxed_form", "low_strain"),
+        acceptable_fatigue=("light_fatigue", "manageable_strain"),
+        failure_characteristics=("uncontrolled_pacing", "excessive_hr_drift", "significant_form_breakdown"),
+        metadata={"fatigue": MECHANICAL_FATIGUE.key, "recovery": MODERATE_RECOVERY.key},
+    ),
+    "long_run": IntentDefinition(
+        key="long_run",
+        title="Long Run",
+        description="Aerobic endurance session emphasizing durability and aerobic efficiency.",
+        success_characteristics=("durability", "steady_aerobic_effort", "controlled_recovery"),
+        acceptable_fatigue=("moderate_endurance_load", "controlled_drift"),
+        failure_characteristics=("poor_recovery", "severe_pace_drop", "high_hr_drift"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": MODERATE_RECOVERY.key},
+    ),
+    "recovery_run": IntentDefinition(
+        key="recovery_run",
+        title="Recovery Run",
+        description="Low-stress recovery session meant to promote facilitation rather than high strain.",
+        success_characteristics=("easy_effort", "quick_recovery", "low_strain"),
+        acceptable_fatigue=("minimal_fatigue", "low_residual_strain"),
+        failure_characteristics=("high_hr_drift", "hard_effort", "poor_recovery"),
+        metadata={"fatigue": UNKNOWN_FATIGUE.key, "recovery": MODERATE_RECOVERY.key},
+    ),
+    "tempo": IntentDefinition(
+        key="tempo",
+        title="Tempo",
+        description="Sustained threshold-style effort with controlled pacing.",
+        success_characteristics=("controlled_threshold_effort", "stable_pacing", "moderate_strain"),
+        acceptable_fatigue=("moderate_threshold_fatigue", "controlled_drift"),
+        failure_characteristics=("pacing_breakdown", "severe_hr_drift", "poor_recovery"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": POOR_RECOVERY.key},
+    ),
+    "threshold": IntentDefinition(
+        key="threshold",
+        title="Threshold",
+        description="Threshold session intended to be sustainable and repeatable.",
+        success_characteristics=("sustainable_power", "stable_pacing", "repeatable_efforts"),
+        acceptable_fatigue=("moderate_threshold_load", "controlled_recovery"),
+        failure_characteristics=("pacing_breakdown", "severe_drop_off", "incomplete_recovery"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": MODERATE_RECOVERY.key},
+    ),
+    "vo2_max": IntentDefinition(
+        key="vo2_max",
+        title="VO2 Max",
+        description="High-intensity interval session emphasizing high aerobic power.",
+        success_characteristics=("high_hr", "repeated_hard_efforts", "small_pace_fade_acceptable"),
+        acceptable_fatigue=("high_intervals", "incomplete_recoveries_acceptable"),
+        failure_characteristics=("poor_repetition_quality", "severe_pacing_breakdown", "excessive_recovery_strain"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": POOR_RECOVERY.key},
+    ),
+    "hill_repeats": IntentDefinition(
+        key="hill_repeats",
+        title="Hill Repeats",
+        description="Strength-oriented intervals with form maintenance under load.",
+        success_characteristics=("repeatable_form", "powerful_efforts", "controlled_recovery"),
+        acceptable_fatigue=("high_local_fatigue", "moderate_form_drift"),
+        failure_characteristics=("form_breakdown", "severe_recovery_degradation", "poor_repeatability"),
+        metadata={"fatigue": MECHANICAL_FATIGUE.key, "recovery": MODERATE_RECOVERY.key},
+    ),
+    "sprint_session": IntentDefinition(
+        key="sprint_session",
+        title="Sprint Session",
+        description="Neuromuscular power session with short high-intensity efforts.",
+        success_characteristics=("high_power", "good_repetition_quality", "fast_recovery"),
+        acceptable_fatigue=("high_neuromuscular_load", "short_recovery"),
+        failure_characteristics=("poor_repetition_quality", "technical_breakdown", "excessive_fatigue"),
+        metadata={"fatigue": MECHANICAL_FATIGUE.key, "recovery": POOR_RECOVERY.key},
+    ),
+    "race": IntentDefinition(
+        key="race",
+        title="Race",
+        description="Competitive performance session where outcome matters and pacing can be aggressive.",
+        success_characteristics=("competitive_execution", "strong_finish", "controlled_risk"),
+        acceptable_fatigue=("high_endurance_cost", "some_risk"),
+        failure_characteristics=("poor_tactical_execution", "breakdown", "inability_to_finish"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": POOR_RECOVERY.key},
+    ),
+}
+
+CYCLING_INTENTS = {
+    "recovery_ride": IntentDefinition(
+        key="recovery_ride",
+        title="Recovery Ride",
+        description="Low-stress aerobic ride focused on renewal rather than hard work.",
+        success_characteristics=("easy_output", "low_strain", "smooth_recovery"),
+        acceptable_fatigue=("minimal_fatigue", "light_residual_strain"),
+        failure_characteristics=("high_strain", "excessive_effort", "poor_recovery"),
+        metadata={"fatigue": UNKNOWN_FATIGUE.key, "recovery": MODERATE_RECOVERY.key},
+    ),
+    "endurance_ride": IntentDefinition(
+        key="endurance_ride",
+        title="Endurance Ride",
+        description="Steady aerobic ride intended to build durability and aerobic efficiency.",
+        success_characteristics=("steady_output", "durability", "controlled_pacing"),
+        acceptable_fatigue=("moderate_endurance_load", "controlled_drift"),
+        failure_characteristics=("power_drop", "poor_recovery", "high_hr_drift"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": MODERATE_RECOVERY.key},
+    ),
+    "tempo_ride": IntentDefinition(
+        key="tempo_ride",
+        title="Tempo Ride",
+        description="Controlled threshold-adjacent ride with sustainable power.",
+        success_characteristics=("controlled_threshold_effort", "repeatable_power", "steady_rhythm"),
+        acceptable_fatigue=("moderate_threshold_load", "controlled_rhythm_drop"),
+        failure_characteristics=("power_breakdown", "uncontrolled_rhythm", "poor_recovery"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": MODERATE_RECOVERY.key},
+    ),
+    "sweet_spot": IntentDefinition(
+        key="sweet_spot",
+        title="Sweet Spot",
+        description="Sustainable high-output interval session near threshold.",
+        success_characteristics=("sustainable_power", "controlled_effort", "repeatable_output"),
+        acceptable_fatigue=("moderate_sweet_spot_load", "controlled_drop_off"),
+        failure_characteristics=("poor_repeatability", "severe_power_drop", "incomplete_recovery"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": MODERATE_RECOVERY.key},
+    ),
+    "threshold": IntentDefinition(
+        key="threshold",
+        title="Threshold",
+        description="Sustained high-output effort intended to improve threshold power.",
+        success_characteristics=("sustainable_power", "stable_pacing", "repeatable_efforts"),
+        acceptable_fatigue=("moderate_threshold_load", "controlled_recovery"),
+        failure_characteristics=("pacing_breakdown", "severe_drop_off", "incomplete_recovery"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": MODERATE_RECOVERY.key},
+    ),
+    "vo2_max": IntentDefinition(
+        key="vo2_max",
+        title="VO2 Max",
+        description="High-intensity intervals meant to stress aerobic power and recovery.",
+        success_characteristics=("high_hr", "repeated_hard_efforts", "small_pace_fade_acceptable"),
+        acceptable_fatigue=("high_intervals", "incomplete_recoveries_acceptable"),
+        failure_characteristics=("poor_repetition_quality", "severe_pacing_breakdown", "excessive_recovery_strain"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": POOR_RECOVERY.key},
+    ),
+    "anaerobic": IntentDefinition(
+        key="anaerobic",
+        title="Anaerobic",
+        description="Short, high-output efforts emphasizing anaerobic power.",
+        success_characteristics=("high_power", "repeatable_sprints", "short_recovery"),
+        acceptable_fatigue=("high_neuromuscular_load", "short_recovery"),
+        failure_characteristics=("power_drop", "technical_breakdown", "excessive_fatigue"),
+        metadata={"fatigue": MECHANICAL_FATIGUE.key, "recovery": POOR_RECOVERY.key},
+    ),
+    "sprint": IntentDefinition(
+        key="sprint",
+        title="Sprint",
+        description="Explosive high-power efforts designed for neuromuscular power.",
+        success_characteristics=("high_power", "clean_repetition", "rapid_recovery"),
+        acceptable_fatigue=("high_power_output", "short_recovery"),
+        failure_characteristics=("poor_repetition", "technical_breakdown", "insufficient_power"),
+        metadata={"fatigue": MECHANICAL_FATIGUE.key, "recovery": POOR_RECOVERY.key},
+    ),
+    "race": IntentDefinition(
+        key="race",
+        title="Race",
+        description="Competitive ride where pacing, tactics, and finish matter.",
+        success_characteristics=("competitive_execution", "strong_finish", "controlled_risk"),
+        acceptable_fatigue=("high_endurance_cost", "some_risk"),
+        failure_characteristics=("poor_tactical_execution", "breakdown", "inability_to_finish"),
+        metadata={"fatigue": CARDIOVASCULAR_FATIGUE.key, "recovery": POOR_RECOVERY.key},
+    ),
+}
+
+ALL_INTENTS = {**RUNNING_INTENTS, **CYCLING_INTENTS}

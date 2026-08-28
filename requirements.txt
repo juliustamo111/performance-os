@@ -1,1 +1,5 @@
-# Python dependencies will be added as the project evolves.
+garth>=0.4.47
+python-dotenv>=1.0.0
+fitdecode>=1.0.0
+fastapi>=0.110.0
+python-multipart>=0.0.9
